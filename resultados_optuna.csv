@@ -1,0 +1,2 @@
+Modelo,Accuracy_test,F1_macro,F1_weighted,ROC_AUC_macro,Classes,Best_Params,Epochs,Batch_Size,Learning_Rate,Patience_ES,KFolds_objective,Timestamp
+EfficientNetB0 + cabeça densa (Optuna),0.9285714285714286,0.9284264434078509,0.9284264434078507,0.9869719492735366,"[""Pressure Wounds"", ""Surgical Wounds"", ""Venous Wounds""]","{""n_layers"": 1, ""dropout"": 0.22493038655696074, ""activation"": ""relu"", ""units_l1"": 512}",100,16,0.0001,10,5,2025-10-09 04:37:48
