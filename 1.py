@@ -25,12 +25,12 @@ warnings.filterwarnings("ignore")
 # =========================
 # 🔧 Hiperparâmetros fixos
 # =========================
-EPOCHS = 100
+EPOCHS = 1000
 KFOLDS = 5
 BATCH_SIZE = 16
 LEARNING_RATE = 1e-4
 EARLYSTOP_PATIENCE = 10
-N_TRIALS = 20             # ajuste conforme seu tempo/disponibilidade
+N_TRIALS = 100             # ajuste conforme seu tempo/disponibilidade
 SEED = 42
 IMG_SIZE = (224, 224)
 CSV_SAIDA = os.path.join(os.getcwd(), "resultados_optuna.csv")
